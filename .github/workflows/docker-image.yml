@@ -25,4 +25,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ghcr.io/meeterly/argo-flyio:latest
+          tags: ghcr.io/meeterly/aargo-flyio:latest
